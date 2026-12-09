@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="bloody_execution"
+version="1.1.0"
+displayName="血腥处决 Bloody Execution"
+credits="哔哩哔哩玩了114514分钟mc"
+authors="bilibili玩了114514分钟mc"
+
+[[dependencies.bloody_execution]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bloody_execution]]
+    modId="epicfight"
+    mandatory=true
+    versionRange="[19,]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bloody_execution]]
+    modId="bloodybits"
+    mandatory=true
+    versionRange="[0,]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bloody_execution]]
+    modId="impactful"
+    mandatory=true
+    versionRange="[0,]"
+    ordering="NONE"
+    side="BOTH"
+
+
+
+
+

@@ -1,0 +1,5 @@
+# Bloody-Execution
+
+项目源码采用 All Rights Reserved。第三方组件保留原有许可。
+
+[构建环境和依赖](BUILDING.md)
